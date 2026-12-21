@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sane-sec.com/sitemap.xml
